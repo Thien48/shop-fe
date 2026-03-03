@@ -1,10 +1,16 @@
+import FooterPge from "@/features/products/components/Footer";
+import HeaderPage from "@/features/products/components/Header";
+import MainPage from "@/features/products/components/Main";
+import NavPage from "@/features/products/components/Nav";
+
 export default function Home() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-between p-24">
-      <h1 className="text-4xl font-bold">Welcome to the Home Page</h1>
-      <p className="mt-4 text-lg text-gray-600">
-        This is the main page of the application.
-      </p>
-    </main>
+    <>
+      <NavPage />
+      <HeaderPage />
+      {/* Main Content Area  */}
+      <MainPage />
+      <FooterPge />
+    </>
   );
 }

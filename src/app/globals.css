@@ -1,14 +1,20 @@
-@import "tailwindcss";
 @import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap");
+@import "tailwindcss";
 
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --primary: #f47b25;
+  --background-light: "#f47b25";
+  --background-dark: "#221710";
 }
 
 @theme inline {
+  --color-primary: var(--primary);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-background-light: var(--background-light);
+  --color-background-dark: var(--background-dark);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
@@ -22,4 +28,21 @@
 
 body {
   font-family: "Plus Jakarta Sans", sans-serif;
+}
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.shopee-shadow {
+  box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.05);
+}
+.product-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.header-gradient {
+  background: linear-gradient(-180deg, #f53d2d, #f63);
 }
